@@ -1,6 +1,5 @@
 # Lunch at the University: Two Canteens in Switzerland
 
-Arina, Business Analytics final project.
 
 Two canteens of one university, **Gruental** and **Vista**, sell lunches to students and staff. I look at 12 weeks of their real sales (2 October to 22 December 2017) and answer 7 questions of a canteen manager with SQL. The database is PostgreSQL.
 
