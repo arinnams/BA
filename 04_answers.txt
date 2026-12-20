@@ -1,0 +1,78 @@
+Q1. Which canteen earns more money, and why?
+
+ canteen  | lunches | guests | revenue | average_bill 
+----------+---------+--------+---------+--------------
+ Gruental |   11232 |   1087 |   95754 |         8.53
+ Vista    |   10599 |    906 |   86610 |         8.17
+(2 rows)
+
+
+Q2. Which menu line brings the most money? Does the expensive line work well?
+
+  menu_line  | lunches | average_price | revenue | revenue_pct 
+-------------+---------+---------------+---------+-------------
+ Favorite    |    6874 |          7.43 |   53061 |        29.1
+ World       |    6451 |          7.41 |   49312 |        27.0
+ Kitchen     |    3176 |         11.71 |   38177 |        20.9
+ Buffet      |    3132 |          7.55 |   24765 |        13.6
+ Second dish |    2198 |          7.51 |   17049 |         9.3
+(5 rows)
+
+
+Q3. What are the 3 favourite dishes in each canteen?
+
+ canteen  | place |             dish_name              | days_on_menu | lunches_per_day 
+----------+-------+------------------------------------+--------------+-----------------
+ Gruental |     1 | Venison stew                       |            2 |           105.5
+ Gruental |     2 | Meat loaf cordon bleu              |            2 |            89.0
+ Gruental |     3 | Alpine macaroni                    |            2 |            86.0
+ Gruental |     3 | Veal sausage with fries            |            2 |            86.0
+ Vista    |     1 | Meat loaf cordon bleu              |            2 |           124.0
+ Vista    |     2 | Venison stew                       |            2 |           111.0
+ Vista    |     3 | Monte Christo meatballs with pasta |            2 |           100.5
+(7 rows)
+
+
+Q4. Who is the better guest for us: a student or a staff member?
+
+  guest_type  | guests | lunches | lunches_per_guest | average_bill | money_per_guest | revenue_pct 
+--------------+--------+---------+-------------------+--------------+-----------------+-------------
+ Staff        |    476 |    8741 |              18.4 |         9.11 |           167.2 |        43.6
+ Special card |     56 |     791 |              14.1 |         9.32 |           131.7 |         4.0
+ Student      |   1020 |   12299 |              12.1 |         7.76 |            93.5 |        52.3
+(3 rows)
+
+
+Q5. Do women and men choose different food?
+
+ dish_type  | women | men  | women_pct 
+------------+-------+------+-----------
+ Buffet     |  1980 | 1032 |      65.7
+ Vegetarian |  2006 | 2597 |      43.6
+ Vegan      |   982 | 1517 |      39.3
+ Fish       |   199 |  307 |      39.3
+ Chicken    |   463 | 1013 |      31.4
+ Meat       |  2213 | 6625 |      25.0
+(6 rows)
+
+
+Q6. If we cook more meat-free dishes, do we lose guests and money?
+
+ canteen  |   week_type    | lunches | meat_free_lunches | guests | revenue 
+----------+----------------+---------+-------------------+--------+---------
+ Gruental | usual          |    5753 |              1668 |    952 |   49050
+ Gruental | more meat-free |    5479 |              2466 |    936 |   46704
+ Vista    | usual          |    5303 |              1110 |    807 |   43435
+ Vista    | more meat-free |    5296 |              2134 |    774 |   43175
+(4 rows)
+
+
+Q7. Which guests buy something extra with the meal?
+
+ age_group | lunches | with_extra | extra_pct | extra_money 
+-----------+---------+------------+-----------+-------------
+ 15-25     |    8459 |        903 |      10.7 |        1633
+ 26-34     |    6642 |        931 |      14.0 |        1734
+ 35-49     |    3971 |        708 |      17.8 |        1510
+ 50-64     |    1946 |        439 |      22.6 |         924
+(4 rows)

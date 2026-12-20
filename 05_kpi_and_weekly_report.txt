@@ -1,0 +1,49 @@
+KPI 1. Kitchen share: how many lunches of 100 are from the expensive Kitchen line.
+
+ kitchen_pct 
+-------------
+        14.5
+(1 row)
+
+
+KPI 2. Lunches per guest: how often one guest ate with us in 12 weeks.
+
+ lunches_per_guest 
+-------------------
+              14.1
+(1 row)
+
+
+KPI 3. Lunches with an extra: how many lunches of 100 have a bill bigger than the meal.
+
+ extra_pct 
+-----------
+      14.4
+(1 row)
+
+
+KPI 4. Meat-free share: how many cooked dishes of 100 are vegetarian or vegan.
+
+ meat_free_pct 
+---------------
+          39.7
+(1 row)
+
+
+WEEKLY REPORT.
+
+ week_number |   week_type    | lunches | guests | revenue | average_bill | money_from_start 
+-------------+----------------+---------+--------+---------+--------------+------------------
+          40 | usual          |    1784 |    869 |   15090 |         8.46 |            15090
+          41 | more meat-free |    1722 |    828 |   14224 |         8.26 |            29314
+          42 | usual          |    1806 |    851 |   14919 |         8.26 |            44233
+          43 | more meat-free |    1696 |    817 |   14255 |         8.41 |            58488
+          44 | usual          |    1939 |    929 |   16167 |         8.34 |            74656
+          45 | more meat-free |    1766 |    880 |   14554 |         8.24 |            89210
+          46 | more meat-free |    1858 |    881 |   15351 |         8.26 |           104561
+          47 | usual          |    1836 |    889 |   15737 |         8.57 |           120297
+          48 | more meat-free |    1882 |    903 |   15946 |         8.47 |           136243
+          49 | usual          |    1923 |    915 |   15910 |         8.27 |           152153
+          50 | more meat-free |    1851 |    903 |   15549 |         8.40 |           167702
+          51 | usual          |    1768 |    883 |   14661 |         8.29 |           182363
+(12 rows)

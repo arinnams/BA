@@ -1,0 +1,69 @@
+A. How many guests have empty cells?
+
+ all_guests | no_gender | no_age 
+------------+-----------+--------
+       1552 |        56 |     57
+(1 row)
+
+
+B. What type are the guests without gender?
+
+  guest_type  | guests 
+--------------+--------
+ Special card |     56
+(1 row)
+
+
+C. Where is the dish name or the dish type empty?
+
+  menu_line  | menu_rows | no_dish_name | no_dish_type 
+-------------+-----------+--------------+--------------
+ Buffet      |       120 |          120 |            0
+ Favorite    |       120 |            0 |            0
+ Kitchen     |       120 |            0 |            0
+ Second dish |       117 |           12 |            6
+ World       |       120 |            0 |            0
+(5 rows)
+
+
+D. Duplicates: is one receipt saved two times?
+
+ receipt_number | times | guest_1 | guest_2 | total_paid 
+----------------+-------+---------+---------+------------
+        2357543 |     2 |     809 |    1438 |          7
+        2371205 |     2 |     809 |    1438 |          7
+        2371950 |     2 |     740 |    1454 |          7
+        2389806 |     2 |     809 |    1438 |          7
+        2423516 |     2 |    1351 |    1395 |          7
+        2462276 |     2 |     809 |    1438 |          7
+        2567767 |     2 |    1351 |    1395 |          7
+        2591870 |     2 |     809 |    1438 |          7
+(8 rows)
+
+
+E. Does one guest have two rows on the same day?
+
+ guest_id |  day_date  | lunches 
+----------+------------+---------
+       55 | 2017-11-28 |       2
+(1 row)
+
+
+F. Is any bill smaller than the meal? Is any price zero? We want to see 0.
+
+ wrong_money 
+-------------
+           0
+(1 row)
+
+
+G. Which 5 bills are the biggest? Do they look real?
+
+ sale_id | menu_line | meal_price | total_paid 
+---------+-----------+------------+------------
+     447 | Buffet    |        3.6 |       43.2
+    2393 | Kitchen   |         36 |         36
+    3217 | Kitchen   |         30 |       31.5
+    2893 | Kitchen   |         24 |         29
+     960 | Buffet    |         11 |       27.9
+(5 rows)

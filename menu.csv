@@ -1,0 +1,598 @@
+menu_id,day_date,canteen,menu_line,dish_name,dish_type
+1,2017-10-02,Gruental,Favorite,Sliced pork with pasta shells,Meat
+2,2017-10-02,Gruental,World,Potato and vegetable gratin,Vegetarian
+3,2017-10-02,Gruental,Second dish,Lebanese bandigal,Vegetarian
+4,2017-10-02,Gruental,Kitchen,Fried salmon,Fish
+5,2017-10-02,Gruental,Buffet,,Buffet
+6,2017-10-02,Vista,Favorite,Sliced pork with pasta shells,Meat
+7,2017-10-02,Vista,World,Potato and vegetable gratin,Vegetarian
+8,2017-10-02,Vista,Second dish,Lebanese bandigal,Vegetarian
+9,2017-10-02,Vista,Kitchen,Fried salmon,Fish
+10,2017-10-02,Vista,Buffet,,Buffet
+11,2017-10-03,Gruental,Favorite,Chicken leg with fries,Chicken
+12,2017-10-03,Gruental,World,Pasta with cream and bacon,Meat
+13,2017-10-03,Gruental,Second dish,Potato and vegetable gratin,Vegetarian
+14,2017-10-03,Gruental,Kitchen,Risotto Nonna,Vegetarian
+15,2017-10-03,Gruental,Buffet,,Buffet
+16,2017-10-03,Vista,Favorite,Chicken leg with fries,Chicken
+17,2017-10-03,Vista,World,Pasta with cream and bacon,Meat
+18,2017-10-03,Vista,Second dish,Potato and vegetable gratin,Vegetarian
+19,2017-10-03,Vista,Kitchen,Risotto Nonna,Vegetarian
+20,2017-10-03,Vista,Buffet,,Buffet
+21,2017-10-04,Gruental,Favorite,Sweet and sour tofu,Vegan
+22,2017-10-04,Gruental,Second dish,Sliced pork with pasta shells,Meat
+23,2017-10-04,Gruental,World,Veal sausage with noodles,Meat
+24,2017-10-04,Gruental,Kitchen,Pork cordon bleu with broccoli,Meat
+25,2017-10-04,Gruental,Buffet,,Buffet
+26,2017-10-04,Vista,Favorite,Sweet and sour tofu,Vegan
+27,2017-10-04,Vista,Second dish,Chicken leg,Chicken
+28,2017-10-04,Vista,World,Veal sausage with noodles,Meat
+29,2017-10-04,Vista,Kitchen,Pork cordon bleu with broccoli,Meat
+30,2017-10-04,Vista,Buffet,,Buffet
+31,2017-10-05,Gruental,Favorite,Farmer roast with mashed potatoes,Meat
+32,2017-10-05,Gruental,Second dish,Penne bake,Meat
+33,2017-10-05,Gruental,World,Vegetable ravioli,Vegetarian
+34,2017-10-05,Gruental,Kitchen,Zurich sliced veal,Meat
+35,2017-10-05,Gruental,Buffet,,Buffet
+36,2017-10-05,Vista,Favorite,Farmer roast with mashed potatoes,Meat
+37,2017-10-05,Vista,Second dish,Glarus meat roast,Meat
+38,2017-10-05,Vista,World,Vegetable ravioli,Vegetarian
+39,2017-10-05,Vista,Kitchen,Zurich sliced veal,Meat
+40,2017-10-05,Vista,Buffet,,Buffet
+41,2017-10-06,Gruental,Favorite,Pasta bolognese,Meat
+42,2017-10-06,Gruental,Second dish,,
+43,2017-10-06,Gruental,World,Fried tilapia fillet,Fish
+44,2017-10-06,Gruental,Second dish,Sweet and sour tofu,Vegan
+45,2017-10-06,Gruental,Kitchen,Pizokel (Swiss dumplings),Vegetarian
+46,2017-10-06,Gruental,Buffet,,Buffet
+47,2017-10-06,Vista,Favorite,Pasta bolognese,Meat
+48,2017-10-06,Vista,Second dish,,
+49,2017-10-06,Vista,World,Fried tilapia fillet,Fish
+50,2017-10-06,Vista,Second dish,Sweet and sour tofu,Vegan
+51,2017-10-06,Vista,Kitchen,Pizokel (Swiss dumplings),Vegetarian
+52,2017-10-06,Vista,Buffet,,Buffet
+53,2017-10-09,Gruental,Favorite,Chicken Hawaii,Chicken
+54,2017-10-09,Gruental,Second dish,Sliced chicken with wok vegetables,Chicken
+55,2017-10-09,Gruental,World,Chili noodles with Sbrinz cheese,Vegetarian
+56,2017-10-09,Gruental,Kitchen,Quorn stroganoff with wheat,Vegetarian
+57,2017-10-09,Gruental,Second dish,Zurich sliced veal,Meat
+58,2017-10-09,Gruental,Buffet,,Buffet
+59,2017-10-09,Vista,Favorite,Chicken Hawaii,Chicken
+60,2017-10-09,Vista,Second dish,Sliced chicken with wok vegetables,Chicken
+61,2017-10-09,Vista,World,Chili noodles with Sbrinz cheese,Vegetarian
+62,2017-10-09,Vista,Kitchen,Quorn stroganoff with wheat,Vegetarian
+63,2017-10-09,Vista,Buffet,,Buffet
+64,2017-10-10,Gruental,Favorite,Pasta Vesuvio with egg,Vegetarian
+65,2017-10-10,Gruental,Second dish,,Meat
+66,2017-10-10,Gruental,World,Spanish pepper pork roast,Meat
+67,2017-10-10,Gruental,Kitchen,Truffle ravioli with pumpkin,Vegetarian
+68,2017-10-10,Gruental,Buffet,,Buffet
+69,2017-10-10,Vista,Favorite,Pasta Vesuvio with egg,Vegetarian
+70,2017-10-10,Vista,Second dish,,Meat
+71,2017-10-10,Vista,World,Spanish pepper pork roast,Meat
+72,2017-10-10,Vista,Second dish,Chili noodles with Sbrinz cheese,Vegetarian
+73,2017-10-10,Vista,Kitchen,Truffle ravioli with pumpkin,Vegetarian
+74,2017-10-10,Vista,Buffet,,Buffet
+75,2017-10-11,Gruental,Favorite,Paprika potato wedges,Vegetarian
+76,2017-10-11,Gruental,World,Mexican vegetable burrito,Vegan
+77,2017-10-11,Gruental,Kitchen,Beef ragout,Meat
+78,2017-10-11,Gruental,Buffet,,Buffet
+79,2017-10-11,Vista,Favorite,Paprika potato wedges,Vegetarian
+80,2017-10-11,Vista,World,Mexican vegetable burrito,Vegan
+81,2017-10-11,Vista,Second dish,Spanish pepper pork roast,Meat
+82,2017-10-11,Vista,Kitchen,Beef ragout,Meat
+83,2017-10-11,Vista,Buffet,,Buffet
+84,2017-10-12,Gruental,Favorite,Cervelat sausage with pasta,Meat
+85,2017-10-12,Gruental,World,Beetroot and cream cheese risotto,Vegetarian
+86,2017-10-12,Gruental,Second dish,Spanish pepper pork roast,Meat
+87,2017-10-12,Gruental,Kitchen,Veggie burger,Vegan
+88,2017-10-12,Gruental,Buffet,,Buffet
+89,2017-10-12,Vista,Favorite,Cervelat sausage with pasta,Meat
+90,2017-10-12,Vista,Second dish,Paprika potato wedges,Vegetarian
+91,2017-10-12,Vista,World,Beetroot and cream cheese risotto,Vegetarian
+92,2017-10-12,Vista,Kitchen,Veggie burger,Vegan
+93,2017-10-12,Vista,Buffet,,Buffet
+94,2017-10-13,Gruental,Favorite,Middle Eastern sliced seitan,Vegan
+95,2017-10-13,Gruental,Second dish,Cervelat sausage with pasta,Meat
+96,2017-10-13,Gruental,World,Pork schnitzel in cream sauce,Meat
+97,2017-10-13,Gruental,Kitchen,Pumpkin quiche,Vegetarian
+98,2017-10-13,Gruental,Buffet,,Buffet
+99,2017-10-13,Vista,Favorite,Middle Eastern sliced seitan,Vegan
+100,2017-10-13,Vista,Second dish,Cervelat sausage with pasta,Meat
+101,2017-10-13,Vista,World,Pork schnitzel in cream sauce,Meat
+102,2017-10-13,Vista,Kitchen,Pumpkin quiche,Vegetarian
+103,2017-10-13,Vista,Buffet,,Buffet
+104,2017-10-16,Gruental,Favorite,Falafel with rice,Vegetarian
+105,2017-10-16,Gruental,Second dish,Middle Eastern sliced seitan,Vegan
+106,2017-10-16,Gruental,World,Pork ragout with vegetables,Meat
+107,2017-10-16,Gruental,Second dish,Pork schnitzel in cream sauce,Meat
+108,2017-10-16,Gruental,Kitchen,Special burger,Meat
+109,2017-10-16,Gruental,Buffet,,Buffet
+110,2017-10-16,Vista,Favorite,Falafel with rice,Vegetarian
+111,2017-10-16,Vista,Second dish,Middle Eastern sliced seitan,Vegan
+112,2017-10-16,Vista,World,Pork ragout with vegetables,Meat
+113,2017-10-16,Vista,Second dish,Pork schnitzel in cream sauce,Meat
+114,2017-10-16,Vista,Kitchen,Special burger,Meat
+115,2017-10-16,Vista,Buffet,,Buffet
+116,2017-10-17,Gruental,Favorite,Veal sausage with fries,Meat
+117,2017-10-17,Gruental,World,Pasta with garlic and oil,Vegan
+118,2017-10-17,Gruental,Second dish,Pork ragout,Meat
+119,2017-10-17,Gruental,Kitchen,Cod fillet with rice,Fish
+120,2017-10-17,Gruental,Second dish,,
+121,2017-10-17,Gruental,Buffet,,Buffet
+122,2017-10-17,Vista,Favorite,Veal sausage with fries,Meat
+123,2017-10-17,Vista,World,Pasta with garlic and oil,Vegan
+124,2017-10-17,Vista,Second dish,Pork ragout,Meat
+125,2017-10-17,Vista,Kitchen,Cod fillet with rice,Fish
+126,2017-10-17,Vista,Buffet,,Buffet
+127,2017-10-18,Gruental,Favorite,Massaman chicken curry,Chicken
+128,2017-10-18,Gruental,Second dish,Veal sausage with spaetzli,Meat
+129,2017-10-18,Gruental,World,Meat loaf with spaetzli,Meat
+130,2017-10-18,Gruental,Second dish,Pasta with garlic and oil,Vegan
+131,2017-10-18,Gruental,Kitchen,Capuns (Swiss chard rolls),Vegetarian
+132,2017-10-18,Gruental,Buffet,,Buffet
+133,2017-10-18,Vista,Favorite,Massaman chicken curry,Chicken
+134,2017-10-18,Vista,Second dish,Veal sausage with spaetzli,Meat
+135,2017-10-18,Vista,World,Meat loaf with spaetzli,Meat
+136,2017-10-18,Vista,Second dish,Pasta with garlic and oil,Vegan
+137,2017-10-18,Vista,Kitchen,Capuns (Swiss chard rolls),Vegetarian
+138,2017-10-18,Vista,Buffet,,Buffet
+139,2017-10-19,Gruental,Favorite,Alpine macaroni,Vegetarian
+140,2017-10-19,Gruental,World,Smoked pork loin,Meat
+141,2017-10-19,Gruental,Kitchen,Pork piccata with risotto,Meat
+142,2017-10-19,Gruental,Buffet,,Buffet
+143,2017-10-19,Vista,Favorite,Alpine macaroni,Vegetarian
+144,2017-10-19,Vista,World,Smoked pork loin,Meat
+145,2017-10-19,Vista,Kitchen,Pork piccata with risotto,Meat
+146,2017-10-19,Vista,Buffet,,Buffet
+147,2017-10-20,Gruental,Favorite,Beef stroganoff,Meat
+148,2017-10-20,Gruental,Second dish,Massaman chicken curry,Chicken
+149,2017-10-20,Gruental,World,Potato and spinach gratin,Vegetarian
+150,2017-10-20,Gruental,Second dish,Smoked pork loin,Meat
+151,2017-10-20,Gruental,Kitchen,Spaghetti with smoked salmon,Fish
+152,2017-10-20,Gruental,Buffet,,Buffet
+153,2017-10-20,Vista,Favorite,Beef stroganoff,Meat
+154,2017-10-20,Vista,World,Potato and spinach gratin,Vegetarian
+155,2017-10-20,Vista,Kitchen,Spaghetti with smoked salmon,Fish
+156,2017-10-20,Vista,Second dish,Pork piccata with risotto,Meat
+157,2017-10-20,Vista,Buffet,,Buffet
+158,2017-10-23,Gruental,Favorite,Cauliflower cheese medallion,Vegetarian
+159,2017-10-23,Gruental,Second dish,Beef stroganoff,Meat
+160,2017-10-23,Gruental,World,Lentil and vegetable curry,Vegan
+161,2017-10-23,Gruental,Kitchen,Sliced veal with pasta shells,Meat
+162,2017-10-23,Gruental,Buffet,,Buffet
+163,2017-10-23,Vista,Favorite,Cauliflower cheese medallion,Vegetarian
+164,2017-10-23,Vista,Second dish,Spaghetti Alfredo,Meat
+165,2017-10-23,Vista,World,Lentil and vegetable curry,Vegan
+166,2017-10-23,Vista,Kitchen,Sliced veal with pasta shells,Meat
+167,2017-10-23,Vista,Buffet,,Buffet
+168,2017-10-24,Gruental,Favorite,Venison stew,Meat
+169,2017-10-24,Gruental,World,Vegetable paella,Vegetarian
+170,2017-10-24,Gruental,Kitchen,Vegetable tajine,Vegan
+171,2017-10-24,Gruental,Buffet,,Buffet
+172,2017-10-24,Vista,Favorite,Venison stew,Meat
+173,2017-10-24,Vista,World,Vegetable paella,Vegetarian
+174,2017-10-24,Vista,Second dish,Lentil and vegetable curry,Vegan
+175,2017-10-24,Vista,Kitchen,Vegetable tajine,Vegan
+176,2017-10-24,Vista,Buffet,,Buffet
+177,2017-10-25,Gruental,Favorite,Linguine Ticinese,Vegan
+178,2017-10-25,Gruental,Second dish,,Meat
+179,2017-10-25,Gruental,World,Szeged goulash,Meat
+180,2017-10-25,Gruental,Kitchen,Chestnut risotto,Vegetarian
+181,2017-10-25,Gruental,Buffet,,Buffet
+182,2017-10-25,Vista,Favorite,Linguine Ticinese,Vegan
+183,2017-10-25,Vista,Second dish,,Meat
+184,2017-10-25,Vista,World,Szeged goulash,Meat
+185,2017-10-25,Vista,Kitchen,Chestnut risotto,Vegetarian
+186,2017-10-25,Vista,Buffet,,Buffet
+187,2017-10-26,Gruental,Favorite,Broccoli or spinach tart,Vegetarian
+188,2017-10-26,Gruental,World,Chili without meat,Vegan
+189,2017-10-26,Gruental,Second dish,Szeged goulash,Meat
+190,2017-10-26,Gruental,Kitchen,Pork cordon bleu with carrots,Meat
+191,2017-10-26,Gruental,Buffet,,Buffet
+192,2017-10-26,Vista,Favorite,Broccoli or spinach tart,Vegetarian
+193,2017-10-26,Vista,World,Chili without meat,Vegan
+194,2017-10-26,Vista,Second dish,Szeged goulash,Meat
+195,2017-10-26,Vista,Kitchen,Pork cordon bleu with carrots,Meat
+196,2017-10-26,Vista,Buffet,,Buffet
+197,2017-10-27,Gruental,Favorite,Indian chicken curry,Chicken
+198,2017-10-27,Gruental,Second dish,Sausage balls in mushroom sauce,Meat
+199,2017-10-27,Gruental,World,Macaroni with Appenzell cheese,Vegetarian
+200,2017-10-27,Gruental,Second dish,Chili without meat,Vegan
+201,2017-10-27,Gruental,Kitchen,Falafel in pita bread,Vegan
+202,2017-10-27,Gruental,Buffet,,Buffet
+203,2017-10-27,Vista,Favorite,Indian chicken curry,Chicken
+204,2017-10-27,Vista,Second dish,Sausage balls in mushroom sauce,Meat
+205,2017-10-27,Vista,World,Macaroni with Appenzell cheese,Vegetarian
+206,2017-10-27,Vista,Second dish,Chili without meat,Vegan
+207,2017-10-27,Vista,Kitchen,Falafel in pita bread,Vegan
+208,2017-10-27,Vista,Buffet,,Buffet
+209,2017-10-30,Gruental,Favorite,Fried pork neck steak,Meat
+210,2017-10-30,Gruental,Second dish,Macaroni with Appenzell cheese,Vegetarian
+211,2017-10-30,Gruental,World,Monte Christo meatballs with pasta,Meat
+212,2017-10-30,Gruental,Kitchen,Pumpkin lasagne,Vegetarian
+213,2017-10-30,Gruental,Buffet,,Buffet
+214,2017-10-30,Vista,Favorite,Fried pork neck steak,Meat
+215,2017-10-30,Vista,Second dish,Macaroni with Appenzell cheese,Vegetarian
+216,2017-10-30,Vista,World,Monte Christo meatballs with pasta,Meat
+217,2017-10-30,Vista,Kitchen,Pumpkin lasagne,Vegetarian
+218,2017-10-30,Vista,Buffet,,Buffet
+219,2017-10-31,Gruental,Favorite,Vegetable and potato goulash,Vegetarian
+220,2017-10-31,Gruental,Second dish,Sliced chicken in curry sauce,Chicken
+221,2017-10-31,Gruental,World,Meat loaf cordon bleu,Meat
+222,2017-10-31,Gruental,Kitchen,Valais chicken breast,Chicken
+223,2017-10-31,Gruental,Buffet,,Buffet
+224,2017-10-31,Vista,Favorite,Vegetable and potato goulash,Vegetarian
+225,2017-10-31,Vista,Second dish,Pork neck steak,Meat
+226,2017-10-31,Vista,World,Meat loaf cordon bleu,Meat
+227,2017-10-31,Vista,Kitchen,Valais chicken breast,Chicken
+228,2017-10-31,Vista,Buffet,,Buffet
+229,2017-11-01,Gruental,Favorite,Veal patty with fries,Meat
+230,2017-11-01,Gruental,Second dish,Vegetable and potato goulash,Vegetarian
+231,2017-11-01,Gruental,World,Pasta with red pesto,Vegetarian
+232,2017-11-01,Gruental,Kitchen,Hunter burger,Meat
+233,2017-11-01,Gruental,Buffet,,Buffet
+234,2017-11-01,Vista,Favorite,Veal patty with fries,Meat
+235,2017-11-01,Vista,Second dish,Vegetable and potato goulash,Vegetarian
+236,2017-11-01,Vista,World,Pasta with red pesto,Vegetarian
+237,2017-11-01,Vista,Kitchen,Hunter burger,Meat
+238,2017-11-01,Vista,Buffet,,Buffet
+239,2017-11-02,Gruental,Favorite,Pork piccata with spaghetti,Meat
+240,2017-11-02,Gruental,Second dish,,Meat
+241,2017-11-02,Gruental,World,Nasi goreng with chicken,Chicken
+242,2017-11-02,Gruental,Kitchen,Potato noodle pan,Vegetarian
+243,2017-11-02,Gruental,Buffet,,Buffet
+244,2017-11-02,Vista,Favorite,Pork piccata with spaghetti,Meat
+245,2017-11-02,Vista,World,Nasi goreng with chicken,Chicken
+246,2017-11-02,Vista,Second dish,Pasta with red pesto,Vegetarian
+247,2017-11-02,Vista,Kitchen,Potato noodle pan,Vegetarian
+248,2017-11-02,Vista,Buffet,,Buffet
+249,2017-11-03,Gruental,Favorite,Autumn mushroom plate,Vegetarian
+250,2017-11-03,Gruental,Second dish,,
+251,2017-11-03,Gruental,World,Grandma's meat patties,Meat
+252,2017-11-03,Gruental,Second dish,,
+253,2017-11-03,Gruental,Kitchen,Breaded cod fillet,Fish
+254,2017-11-03,Gruental,Buffet,,Buffet
+255,2017-11-03,Vista,Favorite,Autumn mushroom plate,Vegetarian
+256,2017-11-03,Vista,World,Grandma's meat patties,Meat
+257,2017-11-03,Vista,Second dish,,
+258,2017-11-03,Vista,Kitchen,Breaded cod fillet,Fish
+259,2017-11-03,Vista,Buffet,,Buffet
+260,2017-11-06,Gruental,Favorite,Vegetable fajita,Vegan
+261,2017-11-06,Gruental,Second dish,Grandma's meat patties,Meat
+262,2017-11-06,Gruental,World,Noodles with bacon,Meat
+263,2017-11-06,Gruental,Kitchen,Pasta with butter and sage,Vegetarian
+264,2017-11-06,Gruental,Buffet,,Buffet
+265,2017-11-06,Vista,Favorite,Vegetable fajita,Vegan
+266,2017-11-06,Vista,Second dish,Grandma's meat patties,Meat
+267,2017-11-06,Vista,World,Noodles with bacon,Meat
+268,2017-11-06,Vista,Kitchen,Pasta with butter and sage,Vegetarian
+269,2017-11-06,Vista,Buffet,,Buffet
+270,2017-11-07,Gruental,Favorite,Vegetable ravioli with gorgonzola,Vegetarian
+271,2017-11-07,Gruental,Second dish,Noodles with bacon,Meat
+272,2017-11-07,Gruental,World,Caribbean tofu curry,Vegan
+273,2017-11-07,Gruental,Kitchen,Breaded salmon burger,Fish
+274,2017-11-07,Gruental,Buffet,,Buffet
+275,2017-11-07,Vista,Favorite,Vegetable ravioli with gorgonzola,Vegetarian
+276,2017-11-07,Vista,Second dish,Noodles with bacon,Meat
+277,2017-11-07,Vista,World,Caribbean tofu curry,Vegan
+278,2017-11-07,Vista,Kitchen,Breaded salmon burger,Fish
+279,2017-11-07,Vista,Buffet,,Buffet
+280,2017-11-08,Gruental,Favorite,Swedish roast,Meat
+281,2017-11-08,Gruental,World,Spaetzli and vegetable pan,Vegetarian
+282,2017-11-08,Gruental,Kitchen,Fried rice,Vegan
+283,2017-11-08,Gruental,Buffet,,Buffet
+284,2017-11-08,Vista,Favorite,Swedish roast,Meat
+285,2017-11-08,Vista,World,Spaetzli and vegetable pan,Vegetarian
+286,2017-11-08,Vista,Kitchen,Fried rice,Vegan
+287,2017-11-08,Vista,Buffet,,Buffet
+288,2017-11-09,Gruental,Favorite,Spaghetti with hot pumpkin sauce,Vegan
+289,2017-11-09,Gruental,Second dish,Spaghetti with gorgonzola sauce,Vegetarian
+290,2017-11-09,Gruental,World,Emmental sausage-meat schnitzel,Meat
+291,2017-11-09,Gruental,Kitchen,Eggplant moussaka,Vegetarian
+292,2017-11-09,Gruental,Buffet,,Buffet
+293,2017-11-09,Vista,Favorite,Spaghetti with hot pumpkin sauce,Vegan
+294,2017-11-09,Vista,World,Emmental sausage-meat schnitzel,Meat
+295,2017-11-09,Vista,Kitchen,Eggplant moussaka,Vegetarian
+296,2017-11-09,Vista,Buffet,,Buffet
+297,2017-11-10,Gruental,Favorite,Quorn stroganoff with roesti,Vegetarian
+298,2017-11-10,Gruental,World,Nepal lentils,Vegan
+299,2017-11-10,Gruental,Kitchen,Hunter's deer stew,Meat
+300,2017-11-10,Gruental,Buffet,,Buffet
+301,2017-11-10,Vista,Favorite,Quorn stroganoff with roesti,Vegetarian
+302,2017-11-10,Vista,World,Nepal lentils,Vegan
+303,2017-11-10,Vista,Second dish,Emmental sausage-meat schnitzel,Meat
+304,2017-11-10,Vista,Kitchen,Hunter's deer stew,Meat
+305,2017-11-10,Vista,Buffet,,Buffet
+306,2017-11-13,Gruental,Favorite,Chicken Hawaii,Chicken
+307,2017-11-13,Gruental,World,Chili noodles with Sbrinz cheese,Vegetarian
+308,2017-11-13,Gruental,Kitchen,Seitan stroganoff,Vegan
+309,2017-11-13,Gruental,Buffet,,Buffet
+310,2017-11-13,Vista,Favorite,Chicken Hawaii,Chicken
+311,2017-11-13,Vista,Second dish,Quorn stroganoff with wheat,Vegetarian
+312,2017-11-13,Vista,World,Chili noodles with Sbrinz cheese,Vegetarian
+313,2017-11-13,Vista,Kitchen,Seitan stroganoff,Vegan
+314,2017-11-13,Vista,Buffet,,Buffet
+315,2017-11-14,Gruental,Favorite,Pasta Vesuvio without egg,Vegan
+316,2017-11-14,Gruental,Second dish,Nepal lentils,Vegan
+317,2017-11-14,Gruental,World,Spanish pepper pork roast,Meat
+318,2017-11-14,Gruental,Kitchen,Truffle ravioli with pumpkin,Vegetarian
+319,2017-11-14,Gruental,Buffet,,Buffet
+320,2017-11-14,Vista,Favorite,Pasta Vesuvio without egg,Vegan
+321,2017-11-14,Vista,Second dish,Nepal lentils,Vegan
+322,2017-11-14,Vista,World,Spanish pepper pork roast,Meat
+323,2017-11-14,Vista,Kitchen,Truffle ravioli with pumpkin,Vegetarian
+324,2017-11-14,Vista,Buffet,,Buffet
+325,2017-11-15,Gruental,Favorite,Paprika potato wedges,Vegetarian
+326,2017-11-15,Gruental,Second dish,,Meat
+327,2017-11-15,Gruental,World,Mexican vegetable burrito,Vegan
+328,2017-11-15,Gruental,Kitchen,Beef ragout,Meat
+329,2017-11-15,Gruental,Buffet,,Buffet
+330,2017-11-15,Vista,Favorite,Paprika potato wedges,Vegetarian
+331,2017-11-15,Vista,Second dish,Chicken burger,Chicken
+332,2017-11-15,Vista,World,Mexican vegetable burrito,Vegan
+333,2017-11-15,Vista,Kitchen,Beef ragout,Meat
+334,2017-11-15,Vista,Buffet,,Buffet
+335,2017-11-16,Gruental,Favorite,Cervelat sausage with pasta,Meat
+336,2017-11-16,Gruental,Second dish,Paprika potato wedges,Vegetarian
+337,2017-11-16,Gruental,World,Beetroot and cream cheese risotto,Vegetarian
+338,2017-11-16,Gruental,Kitchen,Veggie burger,Vegan
+339,2017-11-16,Gruental,Buffet,,Buffet
+340,2017-11-16,Vista,Favorite,Cervelat sausage with pasta,Meat
+341,2017-11-16,Vista,Second dish,Paprika potato wedges,Vegetarian
+342,2017-11-16,Vista,World,Beetroot and cream cheese risotto,Vegetarian
+343,2017-11-16,Vista,Kitchen,Veggie burger,Vegan
+344,2017-11-16,Vista,Buffet,,Buffet
+345,2017-11-17,Gruental,Favorite,Middle Eastern sliced seitan,Vegan
+346,2017-11-17,Gruental,World,Pork schnitzel in cream sauce,Meat
+347,2017-11-17,Gruental,Second dish,Beetroot and cream cheese risotto,Vegetarian
+348,2017-11-17,Gruental,Kitchen,Pumpkin quiche,Vegetarian
+349,2017-11-17,Gruental,Buffet,,Buffet
+350,2017-11-17,Vista,Favorite,Middle Eastern sliced seitan,Vegan
+351,2017-11-17,Vista,World,Pork schnitzel in cream sauce,Meat
+352,2017-11-17,Vista,Kitchen,Pumpkin quiche,Vegetarian
+353,2017-11-17,Vista,Buffet,,Buffet
+354,2017-11-20,Gruental,Favorite,Sliced pork with pasta shells,Meat
+355,2017-11-20,Gruental,World,Potato and vegetable gratin,Vegetarian
+356,2017-11-20,Gruental,Kitchen,Fried salmon,Fish
+357,2017-11-20,Gruental,Second dish,Pumpkin quiche,Vegetarian
+358,2017-11-20,Gruental,Buffet,,Buffet
+359,2017-11-20,Vista,Favorite,Sliced pork with pasta shells,Meat
+360,2017-11-20,Vista,World,Potato and vegetable gratin,Vegetarian
+361,2017-11-20,Vista,Kitchen,Fried salmon,Fish
+362,2017-11-20,Vista,Second dish,Pumpkin quiche,Vegetarian
+363,2017-11-20,Vista,Buffet,,Buffet
+364,2017-11-21,Gruental,Favorite,Chicken leg with fries,Chicken
+365,2017-11-21,Gruental,World,Pasta with cream and bacon,Meat
+366,2017-11-21,Gruental,Kitchen,Risotto Nonna,Vegetarian
+367,2017-11-21,Gruental,Buffet,,Buffet
+368,2017-11-21,Vista,Favorite,Chicken leg with fries,Chicken
+369,2017-11-21,Vista,World,Pasta with cream and bacon,Meat
+370,2017-11-21,Vista,Kitchen,Risotto Nonna,Vegetarian
+371,2017-11-21,Vista,Buffet,,Buffet
+372,2017-11-22,Gruental,Favorite,Sweet and sour tofu,Vegan
+373,2017-11-22,Gruental,World,Veal sausage with noodles,Meat
+374,2017-11-22,Gruental,Second dish,Pasta bake,Meat
+375,2017-11-22,Gruental,Kitchen,Pork cordon bleu with broccoli,Meat
+376,2017-11-22,Gruental,Buffet,,Buffet
+377,2017-11-22,Vista,Favorite,Sweet and sour tofu,Vegan
+378,2017-11-22,Vista,World,Veal sausage with noodles,Meat
+379,2017-11-22,Vista,Second dish,Pasta bake,Meat
+380,2017-11-22,Vista,Kitchen,Pork cordon bleu with broccoli,Meat
+381,2017-11-22,Vista,Buffet,,Buffet
+382,2017-11-23,Gruental,Favorite,Farmer roast with mashed potatoes,Meat
+383,2017-11-23,Gruental,World,Vegetable ravioli,Vegetarian
+384,2017-11-23,Gruental,Second dish,Veal sausage with mashed potatoes,Meat
+385,2017-11-23,Gruental,Kitchen,Zurich sliced veal,Meat
+386,2017-11-23,Gruental,Buffet,,Buffet
+387,2017-11-23,Vista,Favorite,Farmer roast with mashed potatoes,Meat
+388,2017-11-23,Vista,Second dish,Sweet and sour tofu,Vegan
+389,2017-11-23,Vista,World,Vegetable ravioli,Vegetarian
+390,2017-11-23,Vista,Second dish,Veal sausage with mashed potatoes,Meat
+391,2017-11-23,Vista,Kitchen,Zurich sliced veal,Meat
+392,2017-11-23,Vista,Buffet,,Buffet
+393,2017-11-24,Gruental,Favorite,Pasta bolognese,Meat
+394,2017-11-24,Gruental,Second dish,Spaghetti carbonara,Meat
+395,2017-11-24,Gruental,World,Fried tilapia fillet,Fish
+396,2017-11-24,Gruental,Second dish,Minced meat and potato bake,Meat
+397,2017-11-24,Gruental,Kitchen,Pizokel (Swiss dumplings),Vegetarian
+398,2017-11-24,Gruental,Buffet,,Buffet
+399,2017-11-24,Vista,Favorite,Pasta bolognese,Meat
+400,2017-11-24,Vista,World,Fried tilapia fillet,Fish
+401,2017-11-24,Vista,Kitchen,Pizokel (Swiss dumplings),Vegetarian
+402,2017-11-24,Vista,Buffet,,Buffet
+403,2017-11-27,Gruental,Favorite,Cauliflower cheese medallion,Vegetarian
+404,2017-11-27,Gruental,Second dish,Pasta bolognese,Meat
+405,2017-11-27,Gruental,World,Lentil and vegetable curry,Vegan
+406,2017-11-27,Gruental,Kitchen,Sliced veal with pasta shells,Meat
+407,2017-11-27,Gruental,Buffet,,Buffet
+408,2017-11-27,Vista,Favorite,Cauliflower cheese medallion,Vegetarian
+409,2017-11-27,Vista,Second dish,Pasta bolognese,Meat
+410,2017-11-27,Vista,World,Lentil and vegetable curry,Vegan
+411,2017-11-27,Vista,Kitchen,Sliced veal with pasta shells,Meat
+412,2017-11-27,Vista,Buffet,,Buffet
+413,2017-11-28,Gruental,Favorite,Venison stew,Meat
+414,2017-11-28,Gruental,Second dish,Pork schnitzel,Meat
+415,2017-11-28,Gruental,World,Vegetable paella,Vegetarian
+416,2017-11-28,Gruental,Second dish,Lentil dal with rice,Vegan
+417,2017-11-28,Gruental,Kitchen,Vegetable tajine,Vegan
+418,2017-11-28,Gruental,Buffet,,Buffet
+419,2017-11-28,Vista,Favorite,Venison stew,Meat
+420,2017-11-28,Vista,Second dish,Pork schnitzel,Meat
+421,2017-11-28,Vista,World,Vegetable paella,Vegetarian
+422,2017-11-28,Vista,Kitchen,Vegetable tajine,Vegan
+423,2017-11-28,Vista,Buffet,,Buffet
+424,2017-11-29,Gruental,Favorite,Linguine Ticinese,Vegan
+425,2017-11-29,Gruental,Second dish,Venison stew,Meat
+426,2017-11-29,Gruental,World,Szeged goulash,Meat
+427,2017-11-29,Gruental,Kitchen,Chestnut risotto,Vegetarian
+428,2017-11-29,Gruental,Buffet,,Buffet
+429,2017-11-29,Vista,Favorite,Linguine Ticinese,Vegan
+430,2017-11-29,Vista,World,Szeged goulash,Meat
+431,2017-11-29,Vista,Second dish,Vegetable rice with mozzarella sticks,Vegetarian
+432,2017-11-29,Vista,Kitchen,Chestnut risotto,Vegetarian
+433,2017-11-29,Vista,Buffet,,Buffet
+434,2017-11-30,Gruental,Favorite,Broccoli or spinach tart,Vegetarian
+435,2017-11-30,Gruental,World,Chili without meat,Vegan
+436,2017-11-30,Gruental,Second dish,Szeged goulash,Meat
+437,2017-11-30,Gruental,Kitchen,Pork cordon bleu with carrots,Meat
+438,2017-11-30,Gruental,Buffet,,Buffet
+439,2017-11-30,Vista,Favorite,Broccoli or spinach tart,Vegetarian
+440,2017-11-30,Vista,World,Chili without meat,Vegan
+441,2017-11-30,Vista,Second dish,Szeged goulash,Meat
+442,2017-11-30,Vista,Kitchen,Pork cordon bleu with carrots,Meat
+443,2017-11-30,Vista,Buffet,,Buffet
+444,2017-12-01,Gruental,Favorite,Indian chicken curry,Chicken
+445,2017-12-01,Gruental,World,Macaroni with Appenzell cheese,Vegetarian
+446,2017-12-01,Gruental,Second dish,Red Thai curry,Meat
+447,2017-12-01,Gruental,Kitchen,Falafel in pita bread,Vegan
+448,2017-12-01,Gruental,Buffet,,Buffet
+449,2017-12-01,Vista,Favorite,Indian chicken curry,Chicken
+450,2017-12-01,Vista,World,Macaroni with Appenzell cheese,Vegetarian
+451,2017-12-01,Vista,Second dish,Red Thai curry,Vegan
+452,2017-12-01,Vista,Kitchen,Falafel in pita bread,Vegan
+453,2017-12-01,Vista,Buffet,,Buffet
+454,2017-12-04,Gruental,Favorite,Falafel with rice,Vegetarian
+455,2017-12-04,Gruental,Second dish,Indian chicken curry,Chicken
+456,2017-12-04,Gruental,World,Pork ragout with vegetables,Meat
+457,2017-12-04,Gruental,Kitchen,Special burger,Meat
+458,2017-12-04,Gruental,Buffet,,Buffet
+459,2017-12-04,Vista,Favorite,Falafel with rice,Vegetarian
+460,2017-12-04,Vista,Second dish,Chili without meat,Vegan
+461,2017-12-04,Vista,World,Pork ragout with vegetables,Meat
+462,2017-12-04,Vista,Kitchen,Special burger,Meat
+463,2017-12-04,Vista,Buffet,,Buffet
+464,2017-12-05,Gruental,Favorite,Veal sausage with fries,Meat
+465,2017-12-05,Gruental,World,Pasta with garlic and oil,Vegan
+466,2017-12-05,Gruental,Second dish,Farmer pork stew,Meat
+467,2017-12-05,Gruental,Kitchen,Cod fillet with rice,Fish
+468,2017-12-05,Gruental,Buffet,,Buffet
+469,2017-12-05,Vista,Favorite,Veal sausage with fries,Meat
+470,2017-12-05,Vista,World,Pasta with garlic and oil,Vegan
+471,2017-12-05,Vista,Second dish,Farmer pork stew,Meat
+472,2017-12-05,Vista,Kitchen,Cod fillet with rice,Fish
+473,2017-12-05,Vista,Buffet,,Buffet
+474,2017-12-06,Gruental,Favorite,Massaman chicken curry,Chicken
+475,2017-12-06,Gruental,World,Meat loaf with spaetzli,Meat
+476,2017-12-06,Gruental,Second dish,Pasta with garlic and oil,Vegan
+477,2017-12-06,Gruental,Kitchen,Capuns (Swiss chard rolls),Vegetarian
+478,2017-12-06,Gruental,Buffet,,Buffet
+479,2017-12-06,Vista,Favorite,Massaman chicken curry,Chicken
+480,2017-12-06,Vista,World,Meat loaf with spaetzli,Meat
+481,2017-12-06,Vista,Kitchen,Capuns (Swiss chard rolls),Vegetarian
+482,2017-12-06,Vista,Buffet,,Buffet
+483,2017-12-07,Gruental,Favorite,Alpine macaroni,Vegetarian
+484,2017-12-07,Gruental,Second dish,Massaman chicken curry,Chicken
+485,2017-12-07,Gruental,World,Smoked pork loin,Meat
+486,2017-12-07,Gruental,Kitchen,Pork piccata with risotto,Meat
+487,2017-12-07,Gruental,Buffet,,Buffet
+488,2017-12-07,Vista,Favorite,Alpine macaroni,Vegetarian
+489,2017-12-07,Vista,Second dish,Beef burger,Meat
+490,2017-12-07,Vista,World,Smoked pork loin,Meat
+491,2017-12-07,Vista,Kitchen,Pork piccata with risotto,Meat
+492,2017-12-07,Vista,Buffet,,Buffet
+493,2017-12-08,Gruental,Favorite,Beef stroganoff,Meat
+494,2017-12-08,Gruental,Second dish,Barley soup,Meat
+495,2017-12-08,Gruental,World,Potato and spinach gratin,Vegetarian
+496,2017-12-08,Gruental,Kitchen,Spaghetti with smoked salmon,Fish
+497,2017-12-08,Gruental,Buffet,,Buffet
+498,2017-12-08,Vista,Favorite,Beef stroganoff,Meat
+499,2017-12-08,Vista,World,Potato and spinach gratin,Vegetarian
+500,2017-12-08,Vista,Kitchen,Spaghetti with smoked salmon,Fish
+501,2017-12-08,Vista,Buffet,,Buffet
+502,2017-12-11,Gruental,Favorite,Vegetable fajita,Vegan
+503,2017-12-11,Gruental,World,Noodles with bacon,Meat
+504,2017-12-11,Gruental,Second dish,Potato and spinach gratin,Vegetarian
+505,2017-12-11,Gruental,Kitchen,Pasta with butter and sage,Vegetarian
+506,2017-12-11,Gruental,Buffet,,Buffet
+507,2017-12-11,Vista,Favorite,Vegetable fajita,Vegan
+508,2017-12-11,Vista,Second dish,Beef stroganoff,Meat
+509,2017-12-11,Vista,World,Noodles with bacon,Meat
+510,2017-12-11,Vista,Kitchen,Pasta with butter and sage,Vegetarian
+511,2017-12-11,Vista,Buffet,,Buffet
+512,2017-12-12,Gruental,Favorite,Vegetable ravioli with gorgonzola,Vegetarian
+513,2017-12-12,Gruental,Second dish,Noodles with bacon,Meat
+514,2017-12-12,Gruental,World,Caribbean tofu curry,Vegan
+515,2017-12-12,Gruental,Kitchen,Fish nuggets in beer batter,Fish
+516,2017-12-12,Gruental,Buffet,,Buffet
+517,2017-12-12,Vista,Favorite,Vegetable ravioli with gorgonzola,Vegetarian
+518,2017-12-12,Vista,Second dish,Smoked roast pork,Meat
+519,2017-12-12,Vista,World,Caribbean tofu curry,Vegan
+520,2017-12-12,Vista,Kitchen,Fish nuggets in beer batter,Fish
+521,2017-12-12,Vista,Buffet,,Buffet
+522,2017-12-13,Gruental,Favorite,Swedish roast,Meat
+523,2017-12-13,Gruental,World,Spaetzli and vegetable pan,Vegetarian
+524,2017-12-13,Gruental,Kitchen,Fried rice,Vegan
+525,2017-12-13,Gruental,Buffet,,Buffet
+526,2017-12-13,Vista,Favorite,Swedish roast,Meat
+527,2017-12-13,Vista,World,Spaetzli and vegetable pan,Vegetarian
+528,2017-12-13,Vista,Kitchen,Fried rice,Vegan
+529,2017-12-13,Vista,Buffet,,Buffet
+530,2017-12-14,Gruental,Favorite,Spaghetti with hot pumpkin sauce,Vegan
+531,2017-12-14,Gruental,World,Emmental sausage-meat schnitzel,Meat
+532,2017-12-14,Gruental,Kitchen,Eggplant moussaka,Vegetarian
+533,2017-12-14,Gruental,Buffet,,Buffet
+534,2017-12-14,Vista,Favorite,Spaghetti with hot pumpkin sauce,Vegan
+535,2017-12-14,Vista,Second dish,Swedish roast,Meat
+536,2017-12-14,Vista,World,Emmental sausage-meat schnitzel,Meat
+537,2017-12-14,Vista,Kitchen,Eggplant moussaka,Vegetarian
+538,2017-12-14,Vista,Buffet,,Buffet
+539,2017-12-15,Gruental,Favorite,Quorn stroganoff with roesti,Vegetarian
+540,2017-12-15,Gruental,World,Nepal lentils,Vegan
+541,2017-12-15,Gruental,Second dish,Spaghetti with tomato and pumpkin sauce,Vegetarian
+542,2017-12-15,Gruental,Kitchen,Hunter's deer stew,Meat
+543,2017-12-15,Gruental,Buffet,,Buffet
+544,2017-12-15,Vista,Favorite,Quorn stroganoff with roesti,Vegetarian
+545,2017-12-15,Vista,World,Nepal lentils,Vegan
+546,2017-12-15,Vista,Second dish,Spaghetti with tomato and pumpkin sauce,Vegetarian
+547,2017-12-15,Vista,Kitchen,Hunter's deer stew,Meat
+548,2017-12-15,Vista,Buffet,,Buffet
+549,2017-12-18,Gruental,Favorite,Fried pork neck steak,Meat
+550,2017-12-18,Gruental,World,Monte Christo meatballs with pasta,Meat
+551,2017-12-18,Gruental,Second dish,Nepal lentils,Vegan
+552,2017-12-18,Gruental,Kitchen,Pumpkin lasagne,Vegetarian
+553,2017-12-18,Gruental,Buffet,,Buffet
+554,2017-12-18,Vista,Favorite,Fried pork neck steak,Meat
+555,2017-12-18,Vista,World,Monte Christo meatballs with pasta,Meat
+556,2017-12-18,Vista,Second dish,Nepal lentils,Vegan
+557,2017-12-18,Vista,Kitchen,Pumpkin lasagne,Vegetarian
+558,2017-12-18,Vista,Buffet,,Buffet
+559,2017-12-19,Gruental,Favorite,Vegetable and potato goulash,Vegetarian
+560,2017-12-19,Gruental,Second dish,Fried pork neck steak,Meat
+561,2017-12-19,Gruental,World,Meat loaf cordon bleu,Meat
+562,2017-12-19,Gruental,Second dish,Monte Christo meatballs with pasta,Meat
+563,2017-12-19,Gruental,Kitchen,Valais chicken breast,Chicken
+564,2017-12-19,Gruental,Second dish,Venison stew,Meat
+565,2017-12-19,Gruental,Buffet,,Buffet
+566,2017-12-19,Vista,Favorite,Vegetable and potato goulash,Vegetarian
+567,2017-12-19,Vista,Second dish,Fried pork neck steak,Meat
+568,2017-12-19,Vista,World,Meat loaf cordon bleu,Meat
+569,2017-12-19,Vista,Kitchen,Valais chicken breast,Chicken
+570,2017-12-19,Vista,Buffet,,Buffet
+571,2017-12-20,Gruental,Favorite,Veal patty with fries,Meat
+572,2017-12-20,Gruental,Second dish,Vegetable and potato goulash,Vegetarian
+573,2017-12-20,Gruental,World,Pasta with red pesto,Vegetarian
+574,2017-12-20,Gruental,Second dish,Meat loaf slice,Meat
+575,2017-12-20,Gruental,Kitchen,Hunter burger,Meat
+576,2017-12-20,Gruental,Buffet,,Buffet
+577,2017-12-20,Vista,Favorite,Veal patty with fries,Meat
+578,2017-12-20,Vista,World,Pasta with red pesto,Vegetarian
+579,2017-12-20,Vista,Kitchen,Hunter burger,Meat
+580,2017-12-20,Vista,Second dish,Venison stew,Meat
+581,2017-12-20,Vista,Buffet,,Buffet
+582,2017-12-21,Gruental,Favorite,Pork piccata with spaghetti,Meat
+583,2017-12-21,Gruental,World,Nasi goreng with chicken,Chicken
+584,2017-12-21,Gruental,Kitchen,Potato noodle pan,Vegetarian
+585,2017-12-21,Gruental,Buffet,,Buffet
+586,2017-12-21,Vista,Favorite,Pork piccata with spaghetti,Meat
+587,2017-12-21,Vista,World,Nasi goreng with chicken,Chicken
+588,2017-12-21,Vista,Kitchen,Potato noodle pan,Vegetarian
+589,2017-12-21,Vista,Buffet,,Buffet
+590,2017-12-22,Gruental,Favorite,Autumn mushroom plate,Vegetarian
+591,2017-12-22,Gruental,World,Grandma's meat patties,Meat
+592,2017-12-22,Gruental,Kitchen,Breaded cod fillet,Fish
+593,2017-12-22,Gruental,Buffet,,Buffet
+594,2017-12-22,Vista,Favorite,Autumn mushroom plate,Vegetarian
+595,2017-12-22,Vista,World,Grandma's meat patties,Meat
+596,2017-12-22,Vista,Kitchen,Breaded cod fillet,Fish
+597,2017-12-22,Vista,Buffet,,Buffet
